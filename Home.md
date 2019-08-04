@@ -1,4 +1,4 @@
  [
-![a](((https://user-images.githubusercontent.com/52860492/62429163-ea494a00-b702-11e9-9b78-b3e6f7723782.png)
+![a](https://user-images.githubusercontent.com/52860492/62416577-35952700-b635-11e9-8eeb-78de3175926c.jpg)
 )
 ](https://newsmania.club/?p=39)
